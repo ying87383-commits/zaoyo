@@ -1,0 +1,4 @@
+interface:
+  display_name: "LLM Wiki Obsidian"
+  short_description: "Build and maintain Obsidian LLM wikis"
+  default_prompt: "Use $llm-wiki-obsidian to initialize an Obsidian vault as an LLM Wiki knowledge base."
